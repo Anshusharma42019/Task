@@ -1,0 +1,16 @@
+{
+  "name": "slack-api-integration",
+  "version": "1.0.0",
+  "description": "Minimal Slack API implementation with authentication and messaging operations",
+  "main": "slack-client.js",
+
+  "scripts": {
+    "start": "node example-usage.js"
+  },
+  "dependencies": {
+
+    "@slack/web-api": "^7.0.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2"
+  }
+}
